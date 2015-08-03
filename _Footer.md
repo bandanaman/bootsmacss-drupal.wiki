@@ -1,0 +1,1 @@
+Something is confusing? Contact me! [michal@kokocinski.me](mailto:michal@kokocinski.me)
